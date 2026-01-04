@@ -12,5 +12,10 @@ class MainActivity : AppCompatActivity() {
         enableEdgeToEdge()
         setContentView(R.layout.activity_main)
         print("esto es una fiesta")
+        print("esto es una fiesta")
+        print("esto es una fiesta")
+        print("esto es una fiesta")
+        print("esto es una fiesta")
+
         }
 }
